@@ -1,0 +1,1 @@
+Please checkout `FAQ`() first if you have any question.
