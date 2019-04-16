@@ -19,4 +19,4 @@ If you have a question that isn't listed below, please create an issue and we wi
 **A**: Current, no, we consider to support this function may be on the next version.
 
 ### Q: How to solve the "restore command error key:xxx err:-ERR server closed connection" error?
-**A**: The error is raised in the target redis. It's most likely that the key is too big so that use `restore` command in RDB syncing failed. Please reduce the value of the `big_key_threshold` parameter in configuration, once the length of key overpass this threshold, all the fields will be split and write into the target in order.
+**A**: The error is raised in the target redis. It's most likely that the key is too big so that using `restore` command in RDB syncing failed. Please reduce the value of the `big_key_threshold` parameter in configuration, once the length of key overpass this threshold, all the fields will be split and write into the target in order.
