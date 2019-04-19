@@ -28,3 +28,6 @@ If you have a question that isn't listed below, please create an issue and we wi
 * Redis-shake connects the master instead of the slave on the source Redis.
 * Adding Lua script into the target Redis manually.
 * Enabling `redis.replicate_commands()` in the Lua script so only transaction(`multi`+xxxx+`exec`) but not the Lua script will be synced.
+
+### Q: How to sync Redis when `sync` and `psync` commands don't support?
+**A**: In v1.4 version, we will support `rump` mode just like [rump](https://github.com/stickermule/rump) to do full synchronization by `scan` command. However, incremental synchronization is not supported like `sync` and `psync`.
