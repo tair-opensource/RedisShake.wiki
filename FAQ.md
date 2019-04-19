@@ -20,3 +20,6 @@ If you have a question that isn't listed below, please create an issue and we wi
 
 ### Q: How to solve the "restore command error key:xxx err:-ERR server closed connection" error?
 **A**: The error is raised in the target redis. It's most likely that the key is too big so that using `restore` command in RDB syncing failed. Please reduce the value of the `big_key_threshold` parameter in configuration, once the length of key overpass this threshold, all the fields will be split and write into the target in order.
+
+### Q: How to solve the "Error: NOSCRIPT No matching script. Please use EVAL" error?
+**A**: This error means the Lua script lost in the target redis. Please check out this [issue](https://github.com/alibaba/RedisShake/issues/36) to see more details.
