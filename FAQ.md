@@ -30,4 +30,4 @@ If you have a question that isn't listed below, please create an issue and we wi
 * Enabling `redis.replicate_commands()` in the Lua script so only transaction(`multi`+xxxx+`exec`) but not the Lua script will be synced.
 
 ### Q: How to sync Redis when `sync` and `psync` commands don't support?
-**A**: In v1.4 version, we will support `rump` mode just like [rump](https://github.com/stickermule/rump) to do full synchronization by `scan` command. However, incremental synchronization is not supported like `sync` and `psync`.
+**A**: In v1.4 version, we support `rump` mode just like [rump](https://github.com/stickermule/rump) to do full synchronization by `scan` command. However, incremental synchronization is not supported like `sync` and `psync`. Plus, we support to fetch data from Alibaba cloud cluster Redis and Tencent cloud cluster Redis although these `scan` commands are different from the open source `scan` command.
