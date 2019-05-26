@@ -83,19 +83,19 @@ Users can then run the binary directly: `./redis-shake -conf=../conf/redis-shake
 * `target.address`: 10.1.1.1:30331;10.1.1.1:30441;10.1.1.1:30551
 * `target.password`: 12345
 
-&emsp;&emsp;`source.address` also supports automatic detection，see[3.2](#32-集群版cluster到集群版cluster配置举例)。For the target side, as we mentioned before, different data from DB on the source side will be written into different proxy:
+&emsp;&emsp;`source.address` also supports automatic detection，see[3.2](#32-example-cluster-to-cluster-sync)。For the target side, as we mentioned before, different data from DB on the source side will be written into different proxy:
 * 10.1.1.1:20441, 10.1.1.1:20447 => 10.1.1.1:30331
 * 10.1.1.1:20443 => 10.1.1.1:30441
 * 10.1.1.1:20445 => 10.1.1.1:30551
 
 ### 3.4 How to use `dump` mode?
-&emsp;&emsp; The `source.address` and `source.password_raw` should be set, after that, the `output_rdb` marks the output rdb filename.
+&emsp;&emsp; The `source.address` and `source.password_raw` should be set(see `source.*` in [3.2](#32-example-cluster-to-cluster-sync)), after that, the `output_rdb` marks the output rdb filename.
 
 ### 3.5 How to use `decode` mode?
 &emsp;&emsp; Set `input_rdb ` and `output_rdb`. Redis-shake read the `input_rdb` and write the decoded json result into `output_rdb`.
 
 ### 3.6 How to use `restore` mode?
-&emsp;&emsp; Set `input_rdb` marks the input rdb files, then set `target.address` and `target.password_raw`.
+&emsp;&emsp; Set `input_rdb` marks the input rdb files, then set `target.address` and `target.password_raw`(see `target.*` in [3.2](#32-example-cluster-to-cluster-sync)).
 
 ### 3.7 How to use `rump` mode?
 &emsp;&emsp; First, configure the source redis and the destination redis address and password. If the source is Alibaba Cloud or Tencent Cloud's cluster redis version, configure `scan.special_cloud` to `aliyun_cluster` or `tencent_cluster`, redis-shake will scan the key from the source and then write into the target. <br>
