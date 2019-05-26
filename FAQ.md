@@ -46,3 +46,6 @@ If you have a question that isn't listed below, please create an issue and we wi
 
 ### Q: How to solve "checksum validation failed" error?
 **A**: It is because of the source Redis disable checksum, you can set `config set rdbchecksum yes` to enable it.
+
+### Q: Does redis-shake supports syncing different DB(0-15) on the source side to the cluster?
+**A**: Because of Redis cluster only supports db0, so redis-shake will only syncing DB0 to the cluster.
