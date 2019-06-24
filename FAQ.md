@@ -52,3 +52,6 @@ If you have a question that isn't listed below, please create an issue and we wi
 
 ### Q: Does redis-shake supports syncing different DB(0-15) on the source side to the cluster?
 **A**: Because of Redis cluster only supports db0, so redis-shake will only syncing DB0 to the cluster.
+
+### Q: Does redis-shake supports filtering Lua script(not pass)?
+**A**: Yes, redis-shake adds `filter.lua` to filter Lua since v1.6.9. However, in redis 5.0, the Lua script converts to transaction(`multi`+`{commands}`+`exec`) which will be passed.
