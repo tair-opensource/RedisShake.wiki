@@ -55,3 +55,6 @@ If you have a question that isn't listed below, please create an issue and we wi
 
 ### Q: Does redis-shake supports filtering Lua script(not pass)?
 **A**: Yes, redis-shake adds `filter.lua` to filter Lua since v1.6.9. However, in redis 5.0, the Lua script converts to transaction(`multi`+`{commands}`+`exec`) which will be passed.
+
+### Q: How to solve "do dump with failed[EOF]" error?
+**A**: It means the source Redis disconnected, users should check the log. Generally speaking, it's because of the key is too big and the output buffer is full, so increasing the output buffer is a solution.
