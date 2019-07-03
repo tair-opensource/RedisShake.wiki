@@ -2,5 +2,6 @@ Welcome to the RedisShake wiki!
 
 Please check out [FAQ](https://github.com/alibaba/RedisShake/wiki/FAQ) first if you have any question.
 
+* [FAQ](https://github.com/alibaba/RedisShake/wiki/FAQ)
 * [English tutorial](https://github.com/alibaba/RedisShake/wiki/tutorial-about-how-to-set-up)
 * [第一次使用，如何进行配置？](https://github.com/alibaba/RedisShake/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8%EF%BC%8C%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E9%85%8D%E7%BD%AE%EF%BC%9F)
