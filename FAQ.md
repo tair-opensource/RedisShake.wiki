@@ -54,10 +54,13 @@ If you have a question that isn't listed below, please create an issue and we wi
 **A**: Because of Redis cluster only supports db0, so redis-shake will only syncing DB0 to the cluster.
 
 ### Q: Does redis-shake supports filtering Lua script(not pass)?
-**A**: Yes, redis-shake adds `filter.lua` to filter Lua since v1.6.9. However, in redis 5.0, the Lua script converts to transaction(`multi`+`{commands}`+`exec`) which will be passed.
+**A**: Yes, redis-shake adds `filter.lua` to filter Lua since v1.6.9. However, in redis 5.0, the Lua script converts to a transaction(`multi`+`{commands}`+`exec`) which will be passed.
 
 ### Q: How to solve "do dump with failed[EOF]" error?
 **A**: It means the source Redis disconnected, users should check the log. Generally speaking, it's because of the key is too big and the output buffer is full, so increasing the output buffer on the source is a solution.
 
 ### Q: How to solve "ECONNTIMEOUT" error?
 **A**: All the DB nodes on the target cluster side should be network reachable.
+
+### Q: How to check if the migration is finished?
+**A**: After the full synchronization is completed, redis-shake will perform real-time incremental synchronization. The user can determine whether the synchronization is completed by comparing whether `PullCommandTotal - BypassCommandTotal == PushCommandTotal` of the metric interface.
