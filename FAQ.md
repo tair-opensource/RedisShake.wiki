@@ -64,3 +64,7 @@ If you have a question that isn't listed below, please create an issue and we wi
 
 ### Q: How to check if the migration is finished?
 **A**: After the full synchronization is completed, redis-shake will perform real-time incremental synchronization. The user can determine whether the synchronization is completed by comparing whether `PullCommandTotal - BypassCommandTotal == PushCommandTotal` of the metric interface.
+
+* PullCommandTotal: commands pull from the source Redis.
+* BypassCommandTotal: commands filtered. In redis-shake, some commands will be filtered like "opinfo", and if the filter given in the configuration.
+* PushCommandTotal: commands push to the target Redis.
