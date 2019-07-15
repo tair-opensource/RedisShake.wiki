@@ -9,6 +9,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve the "decode Redis resp failed. [error]: EOF" error?
 **A**: If the source side is a slave, and the connection between master and slave is broken, then slave Redis will shut down the redis-shake fetching connection.
 
+### Q: How to solve the "[PANIC] read sync response = ''. EOF" error?
+**A**: Users should check the source Redis log. Generally speaking, the source Redis is saving RDB and reject the new connection, so users can wait for serval minutes and retry.
+
 ### Q: How to solve the "-ERR Can't SYNC while not connected with my master" error?
 **A**: See the above question.
 
