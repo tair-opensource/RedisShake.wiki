@@ -24,6 +24,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve the "-ERR Unable to perform background save" error?
 **A**: It means the source Redis runs out of memory so `bgsave` command failed.
 
+### Q: How to solve the "OOM command not allowed when used memory > 'maxmemory'" error?
+**A**: It means the target Redis memory is too small to write the data, please increase the memory.
+
 ### Q: How to solve the "[PANIC] parse rdb entry error, if the err is :EOF, please check that if the src db log has client outout buffer oom, if so set output buffer larger." error?
 **A**: It means the output buffer is out of memory. This case happens when RDB is too bigger or writing speed is too fast so that redis-shake can't pull data in time. So here comes our recommendation:<br>
 
