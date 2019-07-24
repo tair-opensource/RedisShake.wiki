@@ -76,4 +76,4 @@ If you have a question that isn't listed below, please create an issue and we wi
 * PushCommandTotal: commands push to the target Redis.
 
 ### Q: If I both set `target.db = 3` and `filter.db.whitelist = 0;5;10`, what will happen?
-**A**: The db from 0, 5 and 10 on the source Redis will set into db 3 on the target. If the target Redis type is cluster, `target.db` should only be 0.
+**A**: The db from 0, 5 and 10 on the source Redis will set into db 3 on the target. If the target Redis type is a cluster, `target.db` should only be 0 or -1, 0 means all data will set into db0, -1 means disable so that only db0 on the source will set into db0 on the target.
