@@ -74,3 +74,6 @@ If you have a question that isn't listed below, please create an issue and we wi
 * PullCommandTotal: commands pull from the source Redis.
 * BypassCommandTotal: commands filtered. In redis-shake, some commands will be filtered like "opinfo", and if the filter given in the configuration.
 * PushCommandTotal: commands push to the target Redis.
+
+### Q: If I both set `target.db = 3` and `filter.db.whitelist = 0;5;10`, what will happen?
+**A**: The db from 0, 5 and 10 on the source Redis will set into db 3 on the target. If the target Redis type is cluster, `target.db` should only be 0.
