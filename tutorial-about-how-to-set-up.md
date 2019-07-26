@@ -110,5 +110,8 @@ Users can then run the binary directly: `./redis-shake -conf=../conf/redis-shake
 ### 3.10 How to enable TLS?
 &emsp;&emsp; For some cloud vendors, TLS is supported so that users can enable `source.tls_enable` or `target.tls_enable`. Currently, this parameter is only used for `standalone` mode.
 
+### 3.11 How to sync Codis?
+&emsp;&emsp; Check out this [question](https://github.com/alibaba/RedisShake/wiki/FAQ#q-does-redisshake-supports-codis).
+
 ## 4. run
 &emsp;&emsp; run `./redis-shake -conf=../conf/redis-shake.conf -type=xxx`.
