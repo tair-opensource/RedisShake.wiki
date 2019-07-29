@@ -80,3 +80,6 @@ If you have a question that isn't listed below, please create an issue and we wi
 
 ### Q: Does RedisShake supports Codis?
 **A**: Yes. If the source Redis type is codis, please fetch data from DB node. If the target Redis type is codis, please set the `big_key_threshold` to 1 so that all `restore` command will be parse to Redis command like `set`, `hset`, `zset`, `rpush` and so on, the reason to do so is Codis disable `restore` command. Plus, `filter.lua` should enable because Codis disable write lua script.
+
+### Q: When I set type "restore", why doesn't RedisShake exit when finish restoring RDB but print "wait forever"?
+**A**: This setting is used for the external management program to catch the status. Users can set `http_profile = -1` so that RedisShake will exit when finish restoring RDB.
