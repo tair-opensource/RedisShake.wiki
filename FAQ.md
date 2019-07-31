@@ -83,3 +83,6 @@ If you have a question that isn't listed below, please create an issue and we wi
 
 ### Q: When I set type "restore", why doesn't RedisShake exit when finish restoring RDB but print "wait forever"?
 **A**: This setting is used for the external management program to catch the status. Users can set `http_profile = -1` so that RedisShake will exit when finish restoring RDB.
+
+### Q: If I set `rdb.parallel = 4`, but I have 8 db, how many `dbSyncer` will be started?
+**A**: `rdb.parallel` means the RDB syncing concurrence. At first, only 4 `dbSyncer`/`dbRestore`s start, if one `dbSyncer` finish syncing RDB which means complete full sync and enter the increment syncing stage, the fifth `dbSyncer` starts. If another `dbSyncer` complete full sync again, the sixth `dbSyncer` starts. So when all `dbSyncer` complete full sync, there will be 8 `dbSyncer`s at last.
