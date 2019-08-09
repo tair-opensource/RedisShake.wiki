@@ -56,6 +56,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve "ERR 'EVAL' command keys must in the same slot" error?
 **A**: It means the keys manipulated in the Lua script are not exist on the same DB. So users should modify the Lua script, or add the hashtag to make the keys go into the same DB. In the coming version, redis-shake will support filter commands so Lua can't pass.
 
+### Q: How to solve the "Conf.Options check failed: get target redis version failed[EOF]" error?
+**A**: Some redis type like `twemproxy` may not support `info server` command to fetch redis version, so users can set `target.version` in the configuration to add it manually.
+
 ### Q: Does redis-shake supports syncing different DB(0-15) on the source side to the cluster?
 **A**: Because of Redis cluster only supports db0, so redis-shake will only syncing DB0 to the cluster.
 
