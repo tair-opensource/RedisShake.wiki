@@ -81,8 +81,8 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: If I both set `target.db = 3` and `filter.db.whitelist = 0;5;10`, what will happen?
 **A**: The db from 0, 5 and 10 on the source Redis will set into db 3 on the target. If the target Redis type is a cluster, `target.db` should only be 0 or -1, 0 means all data will set into db0, -1 means disable so that only db0 on the source will set into db0 on the target.
 
-### Q: Does RedisShake supports Codis?
-**A**: Yes. If the source Redis type is codis, please fetch data from DB node. If the target Redis type is codis, please set the `big_key_threshold` to 1 so that all `restore` command will be parse to Redis command like `set`, `hset`, `zset`, `rpush` and so on, the reason to do so is Codis disable `restore` command. Plus, `filter.lua` should enable because Codis disable write lua script.
+### Q: Does RedisShake supports Codis and twemproxy?
+**A**: Yes. If the source Redis type is codis or twemproxy, please fetch data from DB node. If the target Redis type is codis or twemproxy, please set the `big_key_threshold` to 1 so that all `restore` command will be parse to Redis command like `set`, `hset`, `zset`, `rpush` and so on, the reason to do so is because Codis and twemproxy disable `restore` command. Plus, `filter.lua` should enable because Codis and twemproxy disable write lua script.
 
 ### Q: When I set type "restore", why doesn't RedisShake exit when finish restoring RDB but print "wait forever"?
 **A**: This setting is used for the external management program to catch the status. Users can set `http_profile = -1` so that RedisShake will exit when finish restoring RDB.
