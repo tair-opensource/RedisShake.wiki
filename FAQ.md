@@ -77,6 +77,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve "Error: CROSSSLOT Keys in request don't hash to the same slot" error?
 **A**: This means the keys migrated from the source not distribute on the same slot on the target. This error can easily occur when executing a Lua script or operating multiple key commands, especially when the source Redis is standalone while the target is Redis cluster. Users can enable debug log(`log.level = debug`) to find which command or Lua script is illegal and then solve the problem manually.
 
+### Q: How to solve "ERR DUMP payload version or checksum are wrong"?
+**A**: This error occurs when running rump mode from big version to small version, e.g., 4.0 to 2.8, 5.0 to 4.0. This is because some data structure has been changed in the new version. Users can set `big_key_threshold` to 1 so that every key will be split to solve this problem.
+
 ### Q: How to check if the migration is finished?
 **A**: After the full synchronization is completed, redis-shake will perform real-time incremental synchronization. The user can determine whether the synchronization is completed by comparing whether `PullCommandTotal - BypassCommandTotal == PushCommandTotal` of the metric interface.
 
