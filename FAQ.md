@@ -32,6 +32,7 @@ If you have a question that isn't listed below, please create an issue and we wi
 
 1. increase the `parallel` parameter in the configuration(`redis-shake.conf`).
 2. increase the `output-buffer-limit` parameter in the source Redis configuration.
+3. restart redis-shake at low network/business flow period.
 
 ### Q: Does redis-shake support breakpoint resume?
 **A**: Current, no, we consider to support this function may be on the next version.
