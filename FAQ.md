@@ -63,6 +63,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve the "ERR syntax error" error?
 **A**: This error usually raised when the target redis version is less than source redis version so that some commands format are not compatible.
 
+### Q: How to solve the "[xxx] redis address should be all masters or all slaves, master:[xxx], slave[xxx]" error?
+**A**: This error means if the redis address is cluster, users should input either master role or slave role, not both. see [issue#149](https://github.com/alibaba/RedisShake/issues/149)
+
 ### Q: Does redis-shake supports syncing different DB(0-15) on the source side to the cluster?
 **A**: Because of Redis cluster only supports db0, so redis-shake will only syncing DB0 to the cluster.
 
