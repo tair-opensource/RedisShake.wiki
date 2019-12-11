@@ -85,7 +85,7 @@ If you have a question that isn't listed below, please create an issue and we wi
 **A**: This error occurs when running rump mode from big version to small version, e.g., 4.0 to 2.8, 5.0 to 4.0. This is because some data structure has been changed in the new version. Users can set `big_key_threshold` to 1 so that every key will be split to solve this problem.
 
 ### Q: How to solve "[PANIC] restore command response = 'ECONNTIMEOUT: dial tcp xxx:1000: connect: cannot assign requested address', should be 'OK'" error?
-**A**: Generally speaking, it means the socket port runs out.
+**A**: Generally speaking, it means the socket port of redis-shake host runs out.
 
 ### Q: How to check if the migration is finished?
 **A**: After the full synchronization is completed, redis-shake will perform real-time incremental synchronization. The user can determine whether the synchronization is completed by comparing whether `PullCommandTotal - BypassCommandTotal == PushCommandTotal` of the metric interface.
