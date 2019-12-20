@@ -87,6 +87,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve "[PANIC] restore command response = 'ECONNTIMEOUT: dial tcp xxx:1000: connect: cannot assign requested address', should be 'OK'" error?
 **A**: Generally speaking, it means the socket port of redis-shake host runs out.
 
+### Q: What does "return error[ERR Bad data format], ignore it and try to split the value" means?
+**A**: It means the source rdb version is bigger than the target, so use "restore" command to restore the key failed. However, do't worry about this error because redis-shake will split the key into small piece, e.g., `list` will be translated to `lpush` command.
+
 ### Q: How to check if the migration is finished?
 **A**: After the full synchronization is completed, redis-shake will perform real-time incremental synchronization. The user can determine whether the synchronization is completed by comparing whether `PullCommandTotal - BypassCommandTotal == PushCommandTotal` of the metric interface.
 
