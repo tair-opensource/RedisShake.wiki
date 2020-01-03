@@ -4,7 +4,7 @@ If you have a question that isn't listed below, please create an issue and we wi
 **A**: Yes, almost all synchronizations that from low version to high version are supported. E.g., 2.8 to 4.0, 4.0 to 5.0, 2.8 to 2.8.
 
 ### Q: Does RedisShake support from standalone to cluster?
-**A**: Yes, the source side can be `standalone`, `cluster` while the target side can be `standalone`, `cluster`, `proxy`. Under the current version(`1.6.2`), the target type with `cluster` is not supported.
+**A**: Yes, the source side can be `standalone`, `cluster` while the target side can be `standalone`, `cluster`, `proxy`. 
 
 ### Q: How to solve the "decode Redis resp failed. [error]: EOF" error?
 **A**: If the source side is a slave, and the connection between master and slave is broken, then slave Redis will shut down the redis-shake fetching connection.
