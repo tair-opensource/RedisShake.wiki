@@ -40,6 +40,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve the "restore command error key:xxx err:-ERR server closed connection" error?
 **A**: The error is raised in the target redis. It's most likely that the key is too big so that using `restore` command in RDB syncing failed. Please reduce the value of the `big_key_threshold` parameter in configuration, once the length of key overpass this threshold, all the fields will be split and write into the target in order.
 
+### Q: How to solve the "[PANIC] auth failed[-ERR unknown command '']" error?
+**A**: Set the `source.auth_type = auth` and `target.auth_type = auth`, this problem has been solved since v2.6.26. see https://github.com/alibaba/RedisShake/issues/237
+
 ### Q: How to solve the "Error: NOSCRIPT No matching script. Please use EVAL" error?
 **A**: This error means the Lua script lost in the target Redis. In Redis version v4.0.4, the RDB file includes Lua script so this error won't raise. When Redis version is less than v4.0.4, the `evalsha` command will convert to `eval` command which will carry the Lua script the first time tunnel build, after that, `evalsha` won't convert to `eval`. So when redis-shake connects slave which under v4.0.4, run `evalsha` on the source Redis will raise this error. There're several methods to solve this problem:<br>
 
