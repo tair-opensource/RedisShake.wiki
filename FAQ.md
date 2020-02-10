@@ -93,6 +93,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve "ERR syntax error"?
 **A**: When source redis or input RDB version is 5.0 while the target is less than 5.0, e.g., 2.8, 4.0, the `restore` command has already been modified so this error will happen. In the current newest version(1.6.24), this problem hasn't been solved. We'll solve it in the next version, maybe 1.6.25, 1.8, or 2.0.
 
+### Q: How to solve "run ChooseNodeWithCmd failed[transaction command[xxxx] key[yyyyy] not hashed in the same slot]"?
+**A**: In redis cluster, all the keys in a transaction must run in the same slot. This error usually happens when the source redis is standalone while the target is a cluster.
+
 ### Q: What does "return error[ERR Bad data format], ignore it and try to split the value" means?
 **A**: It means the source rdb version is bigger than the target, so use "restore" command to restore the key failed. Don't worry about this error because redis-shake will split the key into small piece, e.g., `list` will be translated to `lpush` command. However, the performance will be decreased, it's better to set `big_key_threshold` to 1 and then restart.
 
