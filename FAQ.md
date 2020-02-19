@@ -43,6 +43,9 @@ If you have a question that isn't listed below, please create an issue and we wi
 ### Q: How to solve the "[PANIC] auth failed[-ERR unknown command '']" error?
 **A**: Set the `source.auth_type = auth` and `target.auth_type = auth`, this problem has been solved since v2.6.26. see https://github.com/alibaba/RedisShake/issues/237
 
+### Q: How to solve the "ERR redis tempory failure" error?
+**A**: This usually happens when the target redis is cluster and db node has experienced master-slave role switched so that the connection needs rebuild. Please check the redis log to confirm that. Clean the target data and try to restart RedisShake.
+
 ### Q: How to solve the "Error: NOSCRIPT No matching script. Please use EVAL" error?
 **A**: This error means the Lua script lost in the target Redis. In Redis version v4.0.4, the RDB file includes Lua script so this error won't raise. When Redis version is less than v4.0.4, the `evalsha` command will convert to `eval` command which will carry the Lua script the first time tunnel build, after that, `evalsha` won't convert to `eval`. So when redis-shake connects slave which under v4.0.4, run `evalsha` on the source Redis will raise this error. There're several methods to solve this problem:<br>
 
