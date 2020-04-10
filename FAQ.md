@@ -19,7 +19,7 @@ If you have a question that isn't listed below, please create an issue and we wi
 **A**: This means the target Redis already has the key that sent from the source. There're two ways to solve this problem: 
 
 1. Delete this key on the target side.
-2. Enable "rewrite=true" in the configuration.
+2. Enable "rewrite=true" in the configuration. (since v1.6.27, set `key_exists = rewrite`)
 
 ### Q: How to solve the "-ERR Unable to perform background save" error?
 **A**: It means the source Redis runs out of memory so `bgsave` command failed.
