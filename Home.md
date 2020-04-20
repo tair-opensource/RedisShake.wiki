@@ -12,5 +12,5 @@ Please check out [FAQ](https://github.com/alibaba/RedisShake/wiki/FAQ) first if 
 
 ## New version introduction:
 * v2.0断点续传支持<br>
-[使用介绍](https://github.com/alibaba/RedisShake/wiki/%E6%96%AD%E7%82%B9%E7%BB%AD%E4%BC%A0%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
-[功能和架构细节](https://github.com/alibaba/RedisShake/wiki/%E6%96%AD%E7%82%B9%E7%BB%AD%E4%BC%A0%E6%9E%B6%E6%9E%84%E7%BB%86%E8%8A%82)
+[使用介绍](https://github.com/alibaba/RedisShake/wiki/%E6%96%AD%E7%82%B9%E7%BB%AD%E4%BC%A0%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)<br>
+[功能和架构细节](https://github.com/alibaba/RedisShake/wiki/%E6%96%AD%E7%82%B9%E7%BB%AD%E4%BC%A0%E6%9E%B6%E6%9E%84%E7%BB%86%E8%8A%82)<br>
