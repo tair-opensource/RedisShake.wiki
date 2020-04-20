@@ -6,8 +6,8 @@ Please check out [FAQ](https://github.com/alibaba/RedisShake/wiki/FAQ) first if 
 *  FAQ：<br>
 &emsp;&emsp;* [english FAQ](https://github.com/alibaba/RedisShake/wiki/FAQ)
 *  tutorial：<br>
-&emsp;&emsp;[English tutorial](https://github.com/alibaba/RedisShake/wiki/tutorial-about-how-to-set-up)
-&emsp;&emsp;[第一次使用，如何进行配置？](https://github.com/alibaba/RedisShake/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8%EF%BC%8C%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E9%85%8D%E7%BD%AE%EF%BC%9F)
+&emsp;&emsp;[English tutorial](https://github.com/alibaba/RedisShake/wiki/tutorial-about-how-to-set-up)<br>
+&emsp;&emsp;[第一次使用，如何进行配置？](https://github.com/alibaba/RedisShake/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8%EF%BC%8C%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E9%85%8D%E7%BD%AE%EF%BC%9F)<br>
 * [配置参数详细说明](https://github.com/alibaba/RedisShake/wiki/restful%E7%9B%91%E6%8E%A7%E6%8C%87%E6%A0%87)
 
 ## New version introduction:
