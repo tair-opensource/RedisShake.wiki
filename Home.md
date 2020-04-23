@@ -4,8 +4,8 @@ Please check out [FAQ](https://github.com/alibaba/RedisShake/wiki/FAQ) first if 
 
 ## First Usage:
 *  FAQ：<br>
-&emsp;&emsp;[english FAQ](https://github.com/alibaba/RedisShake/wiki/FAQ)
-&emsp;&emsp;[常见文档](https://github.com/alibaba/RedisShake/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+&emsp;&emsp;[english FAQ](https://github.com/alibaba/RedisShake/wiki/FAQ)<br>
+&emsp;&emsp;**[常见文档](https://github.com/alibaba/RedisShake/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)**<br>
 *  tutorial：<br>
 &emsp;&emsp;[English tutorial](https://github.com/alibaba/RedisShake/wiki/tutorial-about-how-to-set-up)<br>
 &emsp;&emsp;[第一次使用，如何进行配置？](https://github.com/alibaba/RedisShake/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8%EF%BC%8C%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E9%85%8D%E7%BD%AE%EF%BC%9F)<br>
