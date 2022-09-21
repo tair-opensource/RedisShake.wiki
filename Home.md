@@ -6,6 +6,7 @@ Welcome to the redis-shake wiki!
 
 # redis-shake 3.x 系列文档
 - [快速开始：数据迁移](https://github.com/alibaba/RedisShake/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%EF%BC%9A%E6%95%B0%E6%8D%AE%E8%BF%81%E7%A7%BB)
+- [常见报错](https://github.com/alibaba/RedisShake/wiki/%E5%B8%B8%E8%A7%81%E6%8A%A5%E9%94%99)
 
 
 # redis-shake 2.x 系列文档
