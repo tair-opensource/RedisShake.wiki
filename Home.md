@@ -5,6 +5,7 @@ Welcome to the RedisShake wiki!
 - [RedisShake 3.x](https://github.com/alibaba/RedisShake)：全新 codebase，性能较佳。功能不断完善中，接受答疑。
 
 # RedisShake 3.x 系列文档
+- [快速开始：数据迁移](https://github.com/alibaba/RedisShake/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%EF%BC%9A%E6%95%B0%E6%8D%AE%E8%BF%81%E7%A7%BB)
 
 
 # RedisShake 2.x 系列文档
