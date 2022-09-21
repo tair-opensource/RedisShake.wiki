@@ -8,7 +8,7 @@ Welcome to the RedisShake wiki!
 
 
 # RedisShake 2.x 系列文档
-- [RedisShake 2.x 常见问题](https://github.com/alibaba/RedisShake/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+- [RedisShake 2.x 常见问题](https://github.com/alibaba/RedisShake/wiki/RedisShake-2.x-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - 《通过Redis-shake将自建Redis迁移至阿里云》  https://help.aliyun.com/document_detail/111066.html <br>
 - 《使用Redis-shake将备份数据迁移至阿里云》  https://help.aliyun.com/document_detail/116378.html <br>
 - 《通过Redis-shake实现Redis实例间的数据迁移》  https://help.aliyun.com/document_detail/117311.html <br>
