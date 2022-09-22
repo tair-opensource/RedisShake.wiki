@@ -61,4 +61,41 @@ end
 
 将 database 1 的数据发送到 databse 0，将 database 0 的数据发送到 database 1，其余 database 的数据均丢弃。
 
+## skip_scripts.lua 跳过所有 SCRIPTING 命令
+
+有时候备库不支持 `SCRIPT LOAD` 命令，可以使用 `skip_scripts.lua` 过滤掉所有 LUA 脚本。
+
+```lua
+-- skip all scripts included LUA scripts and Redis Functions.
+function filter(id, is_base, group, cmd_name, keys, slots, db_id, timestamp_ms)
+    if group == "SCRIPTING" then
+        return 1, db_id -- disallow
+    else
+        return 0, db_id -- allow
+    end
+end
+```
+
+## key_prefix.lua 按前缀过滤
+
+举例过滤掉前缀为 `ABC` 的数据：
+
+```lua
+-- skip keys prefixed with ABC
+function filter(id, is_base, group, cmd_name, keys, slots, db_id, timestamp_ms)
+    if #keys ~= 1 then
+        return 0, db_id -- allow
+    end
+
+    if string.sub(keys[1], 0, 3) == "ABC" then
+    return 1, db_id -- disallow
+    end
+
+    return 0, db_id -- allow
+end
+```
+
+- 可以修改返回值，控制是过滤掉指定前缀的数据，还是仅通过制定前缀的数据。
+- 注意对于增量的 `MSET ABC1 value ABC2 value` 这种命令，需要在 lua 中额外判断。
+
 
