@@ -41,7 +41,7 @@ password = "r-aaaaa:xxxxx"
 
 2. 运行 redis-shake：
 ```
-redis-shake sync.toml
+redis-shake restore.toml
 ```
 
 # dump.rdb 恢复至集群实例 B
@@ -61,7 +61,7 @@ password = "r-ccccc:xxxxx"
 
 2. 运行 redis-shake：
 ```
-redis-shake sync.toml
+redis-shake restore.toml
 ```
 
 
