@@ -5,6 +5,9 @@ Welcome to the redis-shake wiki!
 - [redis-shake 3.x](https://github.com/alibaba/RedisShake)：全新 codebase，性能较佳。功能不断完善中，接受答疑。
 
 # redis-shake 3.x 系列文档
+
+⚠️ redis-shake 的目的端 Redis 版本要求大于等于 5.0。不建议继续在生产环境中使用低于 5.0 版本的 Redis。
+
 - [快速开始：数据迁移](https://github.com/alibaba/RedisShake/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%EF%BC%9A%E6%95%B0%E6%8D%AE%E8%BF%81%E7%A7%BB)
 - [快速开始：从 dump.rdb 恢复数据](https://github.com/alibaba/RedisShake/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%EF%BC%9A%E4%BB%8E-dump.rdb-%E6%81%A2%E5%A4%8D%E6%95%B0%E6%8D%AE)
 - [使用 filters 做数据清洗](https://github.com/alibaba/RedisShake/wiki/%E4%BD%BF%E7%94%A8-filters-%E5%81%9A%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97)
