@@ -1,8 +1,8 @@
 Welcome to the redis-shake wiki!
 
 现在 redis-shake 有两个主版本：
-- [redis-shake 2.x](https://github.com/alibaba/RedisShake/tree/develop)：功能最丰富，支持 rump 模式。存在已知问题，不再维护，遇到问题可以尝试 3.0 版本。
-- [redis-shake 3.x](https://github.com/alibaba/RedisShake)：全新 codebase，性能较佳。功能不断完善中，接受答疑。
+- [redis-shake 2.x](https://github.com/alibaba/RedisShake/tree/develop)：持续更新 3 年，目前停止更新与答疑，遇到问题推荐尝试 3.x 版本。
+- [redis-shake 3.x](https://github.com/alibaba/RedisShake)：基于 redis-shake 2.x 重写，代码可读性高，性能较佳。
 
 # redis-shake 3.x 系列文档
 
