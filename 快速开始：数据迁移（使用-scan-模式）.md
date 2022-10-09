@@ -145,7 +145,7 @@ python3 cluster_helper.py ../redis-shake ../scan.toml
 
 # Redis 哨兵模式
 
-忽略 sentinel 节点，将哨兵拓扑当成普通的主从节点即可，参照 [单机到单机：A->B](https://github.com/alibaba/RedisShake/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%EF%BC%9A%E6%95%B0%E6%8D%AE%E8%BF%81%E7%A7%BB#%E5%8D%95%E6%9C%BA%E5%88%B0%E5%8D%95%E6%9C%BAa-b) 配置文件：
+忽略 sentinel 节点，将哨兵拓扑当成普通的主从节点即可，参照`单机到单机：A->B`配置文件：
 1. source 的 address 写源端的 master 或 slave 节点地址，推荐 slave 节点。
 2. target 的 address 些目的端的 master 节点地址。
 
