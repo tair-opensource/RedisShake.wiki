@@ -1,4 +1,4 @@
-对于大多数 Redis 的数据迁移推荐[《快速开始：数据迁移》](https://github.com/alibaba/RedisShake/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%EF%BC%9A%E6%95%B0%E6%8D%AE%E8%BF%81%E7%A7%BB)中的方案，但是考虑到部分云厂商出于种种考虑禁用了 Redis 的 PSync 命令，所以导致前述方案不可用。
+对于大多数 Redis 的数据迁移推荐[《快速开始：数据迁移》](https://github.com/alibaba/RedisShake/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%EF%BC%9A%E6%95%B0%E6%8D%AE%E8%BF%81%E7%A7%BB)中的方案，当云厂商出于种种考虑禁用了 Redis 的 PSync 命令时，前述方案不可用。
 对于这种情况可以使用 redis-shake 的 scan 模式来进行数据迁移，原理是调用 `scan` 命令来获取 Redis 中的 key，然后使用 `dump` 命令获取 key 的内容，最终使用 `restore` 命令恢复 key 至目的端。
 
 
