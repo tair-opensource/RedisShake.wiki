@@ -22,4 +22,3 @@ Welcome to the redis-shake wiki!
 - 《通过 redis-shake 将自建 Redis 迁移至阿里云》  https://help.aliyun.com/document_detail/111066.html <br>
 - 《使用 redis-shake 将备份数据迁移至阿里云》  https://help.aliyun.com/document_detail/116378.html <br>
 - 《通过 redis-shake 实现 Redis 实例间的数据迁移》  https://help.aliyun.com/document_detail/117311.html <br>
-- 《通过 redis-shake 实现 Redis 实例间的单向同步》  https://help.aliyun.com/document_detail/159457.html <br>
