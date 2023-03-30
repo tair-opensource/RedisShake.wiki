@@ -1,9 +1,5 @@
 Welcome to the redis-shake wiki!
 
-现在 redis-shake 有两个主版本：
-- [redis-shake 2.x](https://github.com/alibaba/RedisShake/tree/develop)：持续更新 3 年，目前停止更新与答疑，遇到问题推荐尝试 3.x 版本。
-- [redis-shake 3.x](https://github.com/alibaba/RedisShake)：基于 redis-shake 2.x 重写，代码可读性高，性能较佳。
-
 # redis-shake 3.x 系列文档
 
 - redis-shake 支持三种数据迁移模式：`sync`、`restore` 和 `scan`：
@@ -17,7 +13,7 @@ Welcome to the redis-shake wiki!
 - [常见报错](https://github.com/alibaba/RedisShake/wiki/%E5%B8%B8%E8%A7%81%E6%8A%A5%E9%94%99)
 
 
-# redis-shake 2.x 系列文档
+# redis-shake 2.x 系列文档（停止维护、答疑）
 - [redis-shake 2.x 常见问题](https://github.com/alibaba/RedisShake/wiki/redis%E2%80%90shake-2.x-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - README：https://github.com/alibaba/RedisShake/blob/develop/conf/redis-shake.conf
 - conf：https://github.com/alibaba/RedisShake/blob/develop/README.md
