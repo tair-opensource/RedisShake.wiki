@@ -12,6 +12,8 @@ Welcome to the redis-shake wiki!
 - [从常见云厂商迁出数据](https://github.com/alibaba/RedisShake/wiki/%E4%BB%8E%E5%B8%B8%E8%A7%81%E4%BA%91%E5%8E%82%E5%95%86%E8%BF%81%E5%87%BA%E6%95%B0%E6%8D%AE)
 - [常见报错](https://github.com/alibaba/RedisShake/wiki/%E5%B8%B8%E8%A7%81%E6%8A%A5%E9%94%99)
 
+## 内存占用
+redis-shake 自身的内存占用与源端 Redis 的内存占用无直接关系。因为 redis-shake 是逐 key 解析发送的，所以 redis-shake 的峰值内存由源端 Redis 源端的体积较大的 key 决定。如果 redis-shake 内存占用较多，可以考虑修改配置文件，降低同步 pipeline 的值：pipeline_count_limit。
 
 # redis-shake 2.x 系列文档（停止维护、答疑）
 - [redis-shake 2.x 常见问题](https://github.com/alibaba/RedisShake/wiki/redis%E2%80%90shake-2.x-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
