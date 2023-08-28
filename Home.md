@@ -1,6 +1,9 @@
 Welcome to the redis-shake wiki!
 
-# redis-shake 3.x 系列文档（推荐）
+# redis-shake 4.x 系列文档
+https://tair-opensource.github.io/RedisShake/
+
+# redis-shake 3.x 系列文档
 
 - redis-shake 支持三种数据迁移模式：`sync`、`restore` 和 `scan`：
     - [快速开始：数据迁移（使用 sync 模式）](https://github.com/alibaba/RedisShake/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%EF%BC%9A%E6%95%B0%E6%8D%AE%E8%BF%81%E7%A7%BB)
