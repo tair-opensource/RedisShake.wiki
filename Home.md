@@ -1,7 +1,7 @@
 Welcome to the redis-shake wiki!
 
 # redis-shake 4.x 系列文档
-https://tair-opensource.github.io/RedisShake/
+⚠️ 请跳转：https://tair-opensource.github.io/RedisShake/
 
 # redis-shake 3.x 系列文档
 
